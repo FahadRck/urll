@@ -1,0 +1,7 @@
+{
+  "yts_base_url": "https://yts.lt/",
+  "backup_urls": [
+    "https://yts.lt/",
+    "https://yts.bz/"
+  ]
+}
